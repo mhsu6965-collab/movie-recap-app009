@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Movie Recap",
+    "slug": "movie-recap-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.yourname.movierecap"
+    },
+    "plugins": ["expo-av", "expo-image-picker"]
+  }
+}
